@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\migrations\\20260103074100_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\migrations\\20260103074100_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\dtos\\orderproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\dtos\\orderproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|d:\\@2025\\project\\pharmaceuticalsm\\backend\\pharmacsmsapi\\pharmacsmsapi\\migrations\\20260103043407_createproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01EDCB5B-1B09-4CC2-A8DA-780F5B3E7F44}|PharmaCSMSAPI\\PharmaCSMSAPI.csproj|solutionrelative:pharmacsmsapi\\migrations\\20260103043407_createproductstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260103074100_AddOrders.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Migrations\\20260103074100_AddOrders.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Migrations\\20260103074100_AddOrders.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Migrations\\20260103074100_AddOrders.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Migrations\\20260103074100_AddOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:41:02.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAiwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:37:33.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderProductDto.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\OrderProductDto.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\DTOs\\OrderProductDto.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\OrderProductDto.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\DTOs\\OrderProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:35:59.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Models\\OrderItem.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Models\\OrderItem.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:34:58.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:34:36.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Models\\Order.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Models\\Order.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:34:04.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T04:30:35.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateOrderRequest.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\CreateOrderRequest.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\DTOs\\CreateOrderRequest.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\CreateOrderRequest.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\DTOs\\CreateOrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:35:46.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\DTOs\\CreateProductDto.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\CreateProductDto.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\DTOs\\CreateProductDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T04:28:10.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Services\\JwtService.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Services\\JwtService.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Services\\JwtService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T05:29:43.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAiwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T04:29:58.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\DTOs\\UpdateProductDto.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\DTOs\\UpdateProductDto.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\DTOs\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T04:29:11.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Models\\Product.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Models\\Product.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Models\\Product.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T04:27:24.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:47:32.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260103043407_CreateProductsTable.cs",
+              "DocumentMoniker": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Migrations\\20260103043407_CreateProductsTable.cs",
+              "RelativeDocumentMoniker": "PharmaCSMSAPI\\Migrations\\20260103043407_CreateProductsTable.cs",
+              "ToolTip": "D:\\@2025\\Project\\PharmaceuticalSM\\backend\\PharmaCSMSAPI\\PharmaCSMSAPI\\Migrations\\20260103043407_CreateProductsTable.cs",
+              "RelativeToolTip": "PharmaCSMSAPI\\Migrations\\20260103043407_CreateProductsTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T04:34:08.157Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
